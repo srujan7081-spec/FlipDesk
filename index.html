@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlipDeck — 3D Flashcard Study App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Flip<span>Deck</span> 🗂️</h1>
+      <p class="subtitle">Create custom flashcards, flip to study & auto-save locally</p>
+    </header>
+
+    <form id="cardForm" class="add-card">
+      <input type="text" id="questionInput" placeholder="Question (front)..." required />
+      <input type="text" id="answerInput" placeholder="Answer (back)..." required />
+      <button type="submit">+ Add Card</button>
+    </form>
+
+    <div class="stats-bar">
+      <span id="cardCounter">Card 0 of 0</span>
+      <button id="deleteBtn" class="danger-btn" type="button">Delete Current</button>
+    </div>
+
+    <div class="scene">
+      <div class="card" id="flashcard">
+        <div class="card-face card-front" id="cardFront">
+          Add a flashcard above to start studying!
+        </div>
+        <div class="card-face card-back" id="cardBack">
+          Answer appears here.
+        </div>
+      </div>
+    </div>
+
+    <p class="hint">Click the card to flip</p>
+
+    <div class="controls">
+      <button id="prevBtn" type="button">← Previous</button>
+      <button id="flipBtn" class="primary-btn" type="button">Flip Card</button>
+      <button id="nextBtn" type="button">Next →</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
